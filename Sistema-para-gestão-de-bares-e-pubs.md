@@ -1,0 +1,1 @@
+ Este projeto tem como objetivo fornecer uma solução de um sistema open source para gestão de bares e pubs.
